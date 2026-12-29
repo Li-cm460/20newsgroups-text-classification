@@ -1,0 +1,11 @@
+{
+  "loss": 0.9643690527284043,
+  "accuracy": 0.7484774665042631,
+  "macro_f1": 0.7409208106651162,
+  "best_epoch": 11,
+  "total": 1642,
+  "temperature": 4.0,
+  "alpha": 0.5,
+  "correct": 1229,
+  "parameters": 3763888
+}

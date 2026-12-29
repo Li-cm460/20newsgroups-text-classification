@@ -1,0 +1,26 @@
+﻿模型,真实类别,误判为,误判篇数,该类总数,占该类比例
+TF-IDF + LR,talk.politics.misc,talk.politics.guns,88,310,0.2838709677419355
+TF-IDF + LR,talk.religion.misc,soc.religion.christian,75,251,0.29880478087649404
+TF-IDF + LR,alt.atheism,soc.religion.christian,69,319,0.21630094043887146
+TF-IDF + LR,rec.autos,rec.motorcycles,43,396,0.10858585858585859
+TF-IDF + LR,talk.religion.misc,alt.atheism,42,251,0.16733067729083664
+TextCNN,talk.politics.misc,talk.politics.guns,81,310,0.26129032258064516
+TextCNN,talk.religion.misc,soc.religion.christian,78,251,0.3107569721115538
+TextCNN,comp.os.ms-windows.misc,comp.sys.ibm.pc.hardware,74,394,0.18781725888324874
+TextCNN,alt.atheism,soc.religion.christian,59,319,0.18495297805642633
+TextCNN,rec.autos,rec.motorcycles,53,396,0.13383838383838384
+BiLSTM,talk.politics.misc,talk.politics.guns,75,310,0.24193548387096775
+BiLSTM,talk.religion.misc,soc.religion.christian,67,251,0.26693227091633465
+BiLSTM,alt.atheism,soc.religion.christian,55,319,0.1724137931034483
+BiLSTM,comp.windows.x,comp.graphics,54,395,0.13670886075949368
+BiLSTM,comp.sys.ibm.pc.hardware,comp.os.ms-windows.misc,52,392,0.1326530612244898
+BERT,talk.politics.misc,talk.politics.guns,94,310,0.3032258064516129
+BERT,talk.religion.misc,soc.religion.christian,80,251,0.3187250996015936
+BERT,talk.religion.misc,alt.atheism,51,251,0.20318725099601595
+BERT,alt.atheism,soc.religion.christian,48,319,0.15047021943573669
+BERT,rec.motorcycles,rec.autos,47,398,0.11809045226130653
+蒸馏 TextCNN,talk.politics.misc,talk.politics.guns,92,310,0.2967741935483871
+蒸馏 TextCNN,talk.religion.misc,soc.religion.christian,55,251,0.21912350597609562
+蒸馏 TextCNN,soc.religion.christian,talk.religion.misc,54,398,0.135678391959799
+蒸馏 TextCNN,alt.atheism,soc.religion.christian,49,319,0.1536050156739812
+蒸馏 TextCNN,rec.autos,rec.motorcycles,49,396,0.12373737373737374

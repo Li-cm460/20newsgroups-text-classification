@@ -1,0 +1,39 @@
+{
+  "encoded_blocks_removed": 19,
+  "posts_with_encoded_blocks": 19,
+  "conflict_groups": 7,
+  "input": 11314,
+  "kept": 10945,
+  "excluded": 369,
+  "split_groups": 10934,
+  "reasons": {
+    "empty_after_metadata": 300,
+    "conflicting_labels": 14,
+    "no_tokens": 11,
+    "duplicate": 38,
+    "empty_after_cleaning": 1,
+    "only_stopwords": 5
+  },
+  "class_counts": {
+    "rec.sport.baseball": 572,
+    "comp.sys.mac.hardware": 555,
+    "sci.crypt": 581,
+    "alt.atheism": 467,
+    "comp.windows.x": 577,
+    "sci.med": 576,
+    "sci.electronics": 570,
+    "talk.politics.mideast": 544,
+    "misc.forsale": 568,
+    "rec.sport.hockey": 584,
+    "rec.autos": 560,
+    "comp.os.ms-windows.misc": 561,
+    "rec.motorcycles": 580,
+    "sci.space": 576,
+    "comp.graphics": 565,
+    "comp.sys.ibm.pc.hardware": 577,
+    "talk.politics.guns": 532,
+    "talk.politics.misc": 451,
+    "talk.religion.misc": 359,
+    "soc.religion.christian": 590
+  }
+}

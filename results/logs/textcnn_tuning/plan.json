@@ -1,0 +1,58 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_epochs": 15,
+  "patience": 3,
+  "step_size": 5,
+  "gamma": 0.5,
+  "trials": [
+    {
+      "id": "A",
+      "name": "原配置",
+      "lr": 0.002,
+      "batch_size": 64,
+      "dropout": 0.5,
+      "schedule": "fixed"
+    },
+    {
+      "id": "B",
+      "name": "降低学习率",
+      "lr": 0.001,
+      "batch_size": 64,
+      "dropout": 0.5,
+      "schedule": "fixed"
+    },
+    {
+      "id": "C",
+      "name": "增大批量",
+      "lr": 0.002,
+      "batch_size": 128,
+      "dropout": 0.5,
+      "schedule": "fixed"
+    },
+    {
+      "id": "D",
+      "name": "提高丢弃率",
+      "lr": 0.002,
+      "batch_size": 64,
+      "dropout": 0.65,
+      "schedule": "fixed"
+    },
+    {
+      "id": "E",
+      "name": "分段降学习率",
+      "lr": 0.002,
+      "batch_size": 64,
+      "dropout": 0.5,
+      "schedule": "step"
+    }
+  ],
+  "train_size": 9303,
+  "val_size": 1642,
+  "vocab_size": 28156,
+  "pytorch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

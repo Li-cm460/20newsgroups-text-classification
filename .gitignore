@@ -1,0 +1,30 @@
+# 本地开发环境与缓存
+/.idea/
+/.vscode/
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+/tmp/
+~$*
+*.log
+
+# 原始文本、逐篇预测和模型留在本机
+/data/20newsgroups/
+/data/processed/
+/data/splits/
+/data/*.tar.gz
+/pretrained_models/
+/checkpoints/
+/results/predictions/
+*.pt
+*.joblib
+*.safetensors
+
+# 答辩材料和可识别个人身份的文档仅本地保留
+/report/*
+!/report/*.md

@@ -1,0 +1,81 @@
+{
+  "names": [
+    "alt.atheism",
+    "comp.graphics",
+    "comp.os.ms-windows.misc",
+    "comp.sys.ibm.pc.hardware",
+    "comp.sys.mac.hardware",
+    "comp.windows.x",
+    "misc.forsale",
+    "rec.autos",
+    "rec.motorcycles",
+    "rec.sport.baseball",
+    "rec.sport.hockey",
+    "sci.crypt",
+    "sci.electronics",
+    "sci.med",
+    "sci.space",
+    "soc.religion.christian",
+    "talk.politics.guns",
+    "talk.politics.mideast",
+    "talk.politics.misc",
+    "talk.religion.misc"
+  ],
+  "count": 7532,
+  "batch_size": 32,
+  "warmup": 128,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.14.1+cu130",
+  "models": {
+    "tfidf_lr": {
+      "device": "CPU",
+      "parameters": 473220,
+      "seconds": 0.047074999994947575,
+      "bytes": 4266037,
+      "sha256": {
+        "tfidf_lr.joblib": "90bf12da8629b6340486580104110a2fab824e2851d03daf174bfe409fa8644b"
+      }
+    },
+    "textcnn": {
+      "device": "GPU",
+      "parameters": 3763888,
+      "seconds": 0.2845632999960799,
+      "bytes": 15624777,
+      "sha256": {
+        "textcnn.pt": "0e7d9bae2388803cbfcddb1c0da9687cddb7a00e1ee6044672f5039e5f5131c6"
+      }
+    },
+    "bilstm": {
+      "device": "GPU",
+      "parameters": 3873300,
+      "seconds": 5.518836700008251,
+      "bytes": 16061789,
+      "sha256": {
+        "bilstm.pt": "677e35a9ae6b991e298bbb5a6598e0f687f584a30fda7c13d09829d2c2b313a6"
+      }
+    },
+    "bert": {
+      "device": "GPU",
+      "parameters": 109497620,
+      "seconds": 69.67998030000308,
+      "bytes": 438960511,
+      "sha256": {
+        "config.json": "92b5e9bbd6b61a1a66aba2197948216852c318072c0e2580b74f3b87fb4fbd78",
+        "model.safetensors": "d0f49ff391763187c27ebb880a51df43c74e8fba0a6c69f1c3e6c9807ec88894",
+        "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+        "tokenizer.json": "0d3aef594edd5f9b53e7f814277a9171dc70ff93eb66bda6e01f7aa53997d963",
+        "tokenizer_config.json": "87ad1b9152a48db68810172cbd14ab6983a177e4393fb567c0dd189ad4af5dfe",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    },
+    "textcnn_kd": {
+      "device": "GPU",
+      "parameters": 3763888,
+      "seconds": 0.33378519999678247,
+      "bytes": 15624905,
+      "sha256": {
+        "textcnn_kd.pt": "618095e11e2180eab46bfc48f1cea583e802784533d9c8dfd725d7e90d308d7d"
+      }
+    }
+  }
+}

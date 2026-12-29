@@ -1,0 +1,13 @@
+{
+  "loss": 0.8277347764492615,
+  "accuracy": 0.7667478684531059,
+  "macro_f1": 0.7570269776925049,
+  "best_epoch": 3,
+  "total": 1642,
+  "correct": 1259,
+  "parameters": 109497620,
+  "max_len": 256,
+  "batch_size": 8,
+  "seed": 42,
+  "learning_rate": 2e-05
+}
